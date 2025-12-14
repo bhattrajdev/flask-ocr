@@ -1,0 +1,16 @@
+# --- Core Paddle OCR engine ---
+paddlepaddle==2.6.1
+
+# --- OCR pipeline wrapper ---
+paddleocr==2.7.3
+
+# --- OCR server ---
+flask==3.1.0
+
+# --- Image processing ---
+pillow==10.4.0
+
+# --- Extra dependencies commonly required ---
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+requests==2.31.0
